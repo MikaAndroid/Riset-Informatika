@@ -1,23 +1,25 @@
-# 📝 UAS: Draft Paper Ilmiah
-## Rencana Publikasi Artikel Ilmiah Riset Informatika
+# 📝 UAS: Draft Paper Publikasi Ilmiah
+## Format Publikasi Ilmiah IEEE / SINTA (Markdown & Microsoft Word DOCX)
 
-Folder ini disiapkan untuk pengerjaan **Draft Paper Ilmiah** pada tahap Evaluasi Akhir Semester (UAS).
-
----
-
-### 🎯 Rencana Struktur Naskah Paper (Format IEEE / SINTA)
-1. **Title & Abstract**: Formulasi judul final, abstrak dwibahasa, dan *indexing keywords*.
-2. **Section I: Introduction**: Problem statement, research questions, motivation, dan ringkasan kontribusi.
-3. **Section II: Related Work**: Sintesis mutakhir literatur EDM dan komparasi SOTA.
-4. **Section III: Methodology**: Arsitektur *Gradient Boosting* terkalibrasi, formulasi matematis SHAP, dan skema validasi silang.
-5. **Section IV: Experimental Results**: Analisis mendalam kinerja metrik (PR-AUC, ROC-AUC, Macro-F1), kurva konvergensi, dan tabel komparasi.
-6. **Section V: Explainability & Actionable Discussion**: Analisis dekomposisi SHAP (global summary & local waterfall), interpretasi bagi *academic advisor*.
-7. **Section VI: Threats to Validity & Limitations**: Analisis batasan data dan generalisasi model.
-8. **Section VII: Conclusion & Future Work**: Kesimpulan esensial dan arah riset lanjutan.
-9. **References**: Sitasi standar IEEE/APA minimal 25 artikel bereputasi.
+Folder ini berisi **Draft Paper Publikasi** lengkap hasil riset UAS Riset Informatika, disusun berdasarkan hasil eksperimen riil pada dataset Kaggle/UCI ($N = 4.424$) dan dilengkapi 7 figur grafik resolusi tinggi (300 DPI).
 
 ---
 
-### 📂 Berkas yang Akan Diletakkan di Sini
-* Naskah naskah draft (`paper_draft.docx` / `paper_draft.tex` / `paper_draft.pdf`).
-* Gambar vektor dan grafik beresolusi tinggi (TIFF/PDF 300 DPI).
+### 📄 Berkas di Folder Ini
+* **`Draft_Paper_Publikasi.md`**: Naskah lengkap artikel ilmiah format Markdown (Abstrak dwibahasa, Section I–VII, 6 Tabel, 7 Figur, 25 Referensi IEEE).
+* **`Draft_Paper_Publikasi.docx`**: Naskah artikel ilmiah siap cetak format Microsoft Word (.docx) dengan seluruh 7 figur tersemat.
+* **`figures/`**: 7 grafik publikasi (300 DPI):
+  * `fig1_eda_distribution_correlation.png` — Distribusi 3 kelas & tingkat drop-out menurut faktor finansial/akademik.
+  * `fig2_model_comparison_roc_pr.png` — Kurva ROC-AUC dan PR-AUC 5 model pada Test Set ($N=885$).
+  * `fig3_confusion_threshold_analysis.png` — Confusion matrix ($\tau=0.50$ vs $\tau_{\text{cost}}=0.36$) & kurva biaya asimetris.
+  * `fig4_ablation_study.png` — Studi ablasi fitur rekayasa (34 vs 42) & horizon waktu (Sem 1 vs Tahun 1).
+  * `fig5_shap_global_summary.png` — Peringkat Global 12 fitur teratas & beeswarm Exact TreeSHAP.
+  * `fig6_shap_local_waterfalls.png` — Waterfall lokal Kasus A (Finansial #363) vs Kasus B (Akademik #471).
+  * `fig7_xai_fidelity_stability_prescriptive.png` — Uji Faithfulness AOPC & distribusi intervensi preskriptif ($N=291$).
+
+---
+
+### 🔄 Cara Meregenerasi DOCX
+```bash
+python UAS/Kode/build_paper_docx.py
+```

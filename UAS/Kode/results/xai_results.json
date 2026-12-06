@@ -1,0 +1,275 @@
+{
+    "treeshap_verification": {
+        "base_value_log_odds": -1.123795,
+        "max_efficiency_error": 1.1546319456101628e-14,
+        "efficiency_axiom_passed": true
+    },
+    "global_top15_features": [
+        {
+            "rank": 1,
+            "feature": "Sem2_approval_rate",
+            "mean_abs_shap": 1.079,
+            "domain": "Academic"
+        },
+        {
+            "rank": 2,
+            "feature": "Financial_risk_index",
+            "mean_abs_shap": 0.3952,
+            "domain": "Financial"
+        },
+        {
+            "rank": 3,
+            "feature": "Sem1_approval_rate",
+            "mean_abs_shap": 0.3157,
+            "domain": "Academic"
+        },
+        {
+            "rank": 4,
+            "feature": "Age_at_enrollment",
+            "mean_abs_shap": 0.2034,
+            "domain": "Demographic/Macro"
+        },
+        {
+            "rank": 5,
+            "feature": "Course",
+            "mean_abs_shap": 0.1974,
+            "domain": "Demographic/Macro"
+        },
+        {
+            "rank": 6,
+            "feature": "Curricular_units_2nd_sem_grade",
+            "mean_abs_shap": 0.1069,
+            "domain": "Academic"
+        },
+        {
+            "rank": 7,
+            "feature": "Curricular_units_2nd_sem_evaluations",
+            "mean_abs_shap": 0.1051,
+            "domain": "Academic"
+        },
+        {
+            "rank": 8,
+            "feature": "Mothers_occupation",
+            "mean_abs_shap": 0.0939,
+            "domain": "Demographic/Macro"
+        },
+        {
+            "rank": 9,
+            "feature": "Gender",
+            "mean_abs_shap": 0.0877,
+            "domain": "Demographic/Macro"
+        },
+        {
+            "rank": 10,
+            "feature": "Unemployment_rate",
+            "mean_abs_shap": 0.0863,
+            "domain": "Demographic/Macro"
+        },
+        {
+            "rank": 11,
+            "feature": "Tuition_fees_up_to_date",
+            "mean_abs_shap": 0.072,
+            "domain": "Financial"
+        },
+        {
+            "rank": 12,
+            "feature": "Curricular_units_1st_sem_enrolled",
+            "mean_abs_shap": 0.0707,
+            "domain": "Academic"
+        },
+        {
+            "rank": 13,
+            "feature": "Approved_trend_s2_minus_s1",
+            "mean_abs_shap": 0.058,
+            "domain": "Academic"
+        },
+        {
+            "rank": 14,
+            "feature": "Sem1_eval_efficiency",
+            "mean_abs_shap": 0.0578,
+            "domain": "Academic"
+        },
+        {
+            "rank": 15,
+            "feature": "Application_mode",
+            "mean_abs_shap": 0.0561,
+            "domain": "Demographic/Macro"
+        }
+    ],
+    "local_case_studies": {
+        "Case_A_Financial_Risk": {
+            "test_idx": 363,
+            "prob": 0.7043,
+            "margin_fx": 0.8679,
+            "actual_target": 1,
+            "action": "Financial Relief Intervention",
+            "financial_share": 0.7851,
+            "academic_share": 0.075,
+            "demographic_share": 0.1399,
+            "top_features": [
+                {
+                    "feature": "Financial_risk_index",
+                    "value": 3.0,
+                    "shap_value": 2.9405
+                },
+                {
+                    "feature": "Sem2_approval_rate",
+                    "value": 0.875,
+                    "shap_value": -0.6917
+                },
+                {
+                    "feature": "Nacionality",
+                    "value": 10.0,
+                    "shap_value": -0.4125
+                },
+                {
+                    "feature": "Total_approved_year1",
+                    "value": 14.0,
+                    "shap_value": -0.342
+                },
+                {
+                    "feature": "Sem1_approval_rate",
+                    "value": 0.875,
+                    "shap_value": -0.2698
+                },
+                {
+                    "feature": "Debtor",
+                    "value": 1.0,
+                    "shap_value": 0.2413
+                },
+                {
+                    "feature": "GDP",
+                    "value": -1.7,
+                    "shap_value": 0.1821
+                },
+                {
+                    "feature": "Curricular_units_2nd_sem_grade",
+                    "value": 11.3286,
+                    "shap_value": 0.1343
+                }
+            ]
+        },
+        "Case_B_Academic_Risk": {
+            "test_idx": 471,
+            "prob": 0.9809,
+            "margin_fx": 3.9409,
+            "actual_target": 1,
+            "action": "Academic Mentoring Intervention",
+            "financial_share": 0.0036,
+            "academic_share": 0.8602,
+            "demographic_share": 0.1362,
+            "top_features": [
+                {
+                    "feature": "Sem2_approval_rate",
+                    "value": 0.0,
+                    "shap_value": 2.6087
+                },
+                {
+                    "feature": "Curricular_units_2nd_sem_evaluations",
+                    "value": 0.0,
+                    "shap_value": 0.7429
+                },
+                {
+                    "feature": "Age_at_enrollment",
+                    "value": 29.0,
+                    "shap_value": 0.3671
+                },
+                {
+                    "feature": "Sem1_approval_rate",
+                    "value": 0.1429,
+                    "shap_value": 0.3407
+                },
+                {
+                    "feature": "Curricular_units_2nd_sem_approved",
+                    "value": 0.0,
+                    "shap_value": 0.2014
+                },
+                {
+                    "feature": "Curricular_units_2nd_sem_grade",
+                    "value": 0.0,
+                    "shap_value": 0.1605
+                },
+                {
+                    "feature": "Curricular_units_1st_sem_enrolled",
+                    "value": 7.0,
+                    "shap_value": 0.1518
+                },
+                {
+                    "feature": "Course",
+                    "value": 13.0,
+                    "shap_value": 0.1338
+                }
+            ]
+        }
+    },
+    "xai_quality_metrics": {
+        "fidelity_masking_curve": [
+            {
+                "k_masked": 0,
+                "shap_top_k_PR_AUC": 0.9145,
+                "shap_top_k_ROC_AUC": 0.9391,
+                "random_k_PR_AUC_mean": 0.9145,
+                "random_k_ROC_AUC_mean": 0.9391
+            },
+            {
+                "k_masked": 1,
+                "shap_top_k_PR_AUC": 0.87,
+                "shap_top_k_ROC_AUC": 0.9173,
+                "random_k_PR_AUC_mean": 0.9126,
+                "random_k_ROC_AUC_mean": 0.9377
+            },
+            {
+                "k_masked": 3,
+                "shap_top_k_PR_AUC": 0.7168,
+                "shap_top_k_ROC_AUC": 0.8341,
+                "random_k_PR_AUC_mean": 0.901,
+                "random_k_ROC_AUC_mean": 0.9305
+            },
+            {
+                "k_masked": 5,
+                "shap_top_k_PR_AUC": 0.7392,
+                "shap_top_k_ROC_AUC": 0.855,
+                "random_k_PR_AUC_mean": 0.897,
+                "random_k_ROC_AUC_mean": 0.9306
+            },
+            {
+                "k_masked": 8,
+                "shap_top_k_PR_AUC": 0.6215,
+                "shap_top_k_ROC_AUC": 0.7942,
+                "random_k_PR_AUC_mean": 0.9027,
+                "random_k_ROC_AUC_mean": 0.9333
+            },
+            {
+                "k_masked": 12,
+                "shap_top_k_PR_AUC": 0.5924,
+                "shap_top_k_ROC_AUC": 0.7823,
+                "random_k_PR_AUC_mean": 0.8982,
+                "random_k_ROC_AUC_mean": 0.9308
+            },
+            {
+                "k_masked": 15,
+                "shap_top_k_PR_AUC": 0.5642,
+                "shap_top_k_ROC_AUC": 0.7462,
+                "random_k_PR_AUC_mean": 0.8859,
+                "random_k_ROC_AUC_mean": 0.9244
+            }
+        ],
+        "fidelity_aopc_pr_auc_drop_shap": 0.2305,
+        "fidelity_aopc_pr_auc_drop_random": 0.0149,
+        "stability_epsilon_sigma": 0.01,
+        "stability_n_samples": 100,
+        "stability_n_trials": 5,
+        "stability_mean_rel_l2_deviation": 0.0141,
+        "stability_mean_top5_jaccard": 0.9793
+    },
+    "prescriptive_intervention_distribution": {
+        "threshold_used": 0.36,
+        "total_flagged_students": 291,
+        "counts": {
+            "Academic Mentoring Intervention": 228,
+            "Financial Relief Intervention": 43,
+            "Hybrid Financial + Academic": 15,
+            "Socio-Demographic Counseling": 5
+        }
+    }
+}

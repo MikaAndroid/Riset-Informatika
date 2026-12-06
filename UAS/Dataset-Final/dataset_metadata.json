@@ -1,0 +1,157 @@
+{
+    "source_dataset": "UTS/02-Dataset/student_dropout_dataset.csv",
+    "total_rows": 4424,
+    "total_columns": 44,
+    "n_raw_features": 34,
+    "n_engineered_features": 8,
+    "n_total_features": 42,
+    "raw_features": [
+        "Marital_status",
+        "Application_mode",
+        "Application_order",
+        "Course",
+        "Daytime_evening_attendance",
+        "Previous_qualification",
+        "Nacionality",
+        "Mothers_qualification",
+        "Fathers_qualification",
+        "Mothers_occupation",
+        "Fathers_occupation",
+        "Displaced",
+        "Educational_special_needs",
+        "Debtor",
+        "Tuition_fees_up_to_date",
+        "Gender",
+        "Scholarship_holder",
+        "Age_at_enrollment",
+        "International",
+        "Curricular_units_1st_sem_credited",
+        "Curricular_units_1st_sem_enrolled",
+        "Curricular_units_1st_sem_evaluations",
+        "Curricular_units_1st_sem_approved",
+        "Curricular_units_1st_sem_grade",
+        "Curricular_units_1st_sem_without_evaluations",
+        "Curricular_units_2nd_sem_credited",
+        "Curricular_units_2nd_sem_enrolled",
+        "Curricular_units_2nd_sem_evaluations",
+        "Curricular_units_2nd_sem_approved",
+        "Curricular_units_2nd_sem_grade",
+        "Curricular_units_2nd_sem_without_evaluations",
+        "Unemployment_rate",
+        "Inflation_rate",
+        "GDP"
+    ],
+    "engineered_features": [
+        "Sem1_approval_rate",
+        "Sem2_approval_rate",
+        "Sem1_eval_efficiency",
+        "Sem2_eval_efficiency",
+        "Grade_trend_s2_minus_s1",
+        "Approved_trend_s2_minus_s1",
+        "Total_approved_year1",
+        "Financial_risk_index"
+    ],
+    "train_rows": 3539,
+    "test_rows": 885,
+    "class_distribution_full": {
+        "Non_Dropout_0": 3003,
+        "Dropout_1": 1421,
+        "Dropout_rate_pct": 32.12
+    },
+    "class_distribution_train": {
+        "Non_Dropout_0": 2402,
+        "Dropout_1": 1137,
+        "Dropout_rate_pct": 32.13
+    },
+    "class_distribution_test": {
+        "Non_Dropout_0": 601,
+        "Dropout_1": 284,
+        "Dropout_rate_pct": 32.09
+    },
+    "vif_summary": {
+        "n_features_vif_gt_10": 19,
+        "n_features_exact_collinear": 11,
+        "top_5_vif": [
+            {
+                "Feature": "Grade_trend_s2_minus_s1",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Financial_risk_index",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Curricular_units_2nd_sem_grade",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Curricular_units_2nd_sem_approved",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Total_approved_year1",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            }
+        ],
+        "engineered_features_vif": [
+            {
+                "Feature": "Grade_trend_s2_minus_s1",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Financial_risk_index",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Total_approved_year1",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Approved_trend_s2_minus_s1",
+                "R_squared": 1.0,
+                "VIF": 9999.0,
+                "Exact_Collinear_Note": true
+            },
+            {
+                "Feature": "Sem2_approval_rate",
+                "R_squared": 0.986688,
+                "VIF": 75.119,
+                "Exact_Collinear_Note": false
+            },
+            {
+                "Feature": "Sem1_approval_rate",
+                "R_squared": 0.986281,
+                "VIF": 72.89,
+                "Exact_Collinear_Note": false
+            },
+            {
+                "Feature": "Sem2_eval_efficiency",
+                "R_squared": 0.952194,
+                "VIF": 20.918,
+                "Exact_Collinear_Note": false
+            },
+            {
+                "Feature": "Sem1_eval_efficiency",
+                "R_squared": 0.947691,
+                "VIF": 19.117,
+                "Exact_Collinear_Note": false
+            }
+        ]
+    }
+}
